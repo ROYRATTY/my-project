@@ -1,0 +1,34 @@
+# 使用绝对路径，彻底杜绝 "File Not Found"
+path: D:\CODE\python\ARCADE_Project\datasets\arcade_yolo
+train: images/train
+val: images/val
+test: images/test
+# 类别配置 (保持不变)
+nc: 26
+names:
+  0: RCA_proximal
+  1: RCA_mid
+  2: RCA_distal
+  3: Posterior_descending
+  4: Left_main
+  5: LAD_proximal
+  6: LAD_mid
+  7: LAD_apical
+  8: First_diagonal
+  9: First_diagonal_a
+  10: Second_diagonal
+  11: Second_diagonal_a
+  12: Proximal_circumflex
+  13: Intermediate
+  14: Obtuse_marginal_a
+  15: Obtuse_marginal_b
+  16: Distal_circumflex
+  17: Left_posterolateral
+  18: Left_posterolateral_a
+  19: Left_posterolateral_b
+  20: Posterior_descending_LCX
+  21: Posterolateral_from_RCA
+  22: Posterolateral_from_RCA_a
+  23: Posterolateral_from_RCA_b
+  24: Posterolateral_from_RCA_c
+  25: Background
